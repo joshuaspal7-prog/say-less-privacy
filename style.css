@@ -1,0 +1,9 @@
+body { margin: 0; background: #fff7f2; color: #3b0a12; font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+header { background: #cf2f1d; color: #fff7f2; padding: 28px 20px; }
+header a { color: #ffd65c; }
+main { max-width: 720px; margin: 0 auto; padding: 8px 20px 48px; }
+h1 { margin: 0; font-size: 30px; }
+h2 { margin-top: 32px; font-size: 21px; }
+.note { background: #ffd65c; border-radius: 14px; padding: 14px 16px; }
+a { color: #cf2f1d; }
+li { margin: 6px 0; }
